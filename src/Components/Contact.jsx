@@ -69,7 +69,6 @@ export default function Contact() {
         </div>
       </div>
 
-      <p className="small-note">Tip: replace EmailJS placeholders with your service/template/public key in the code above.</p>
     </section>
   );
 }
