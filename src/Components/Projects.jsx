@@ -29,7 +29,7 @@ export default function Projects() {
         {projects.map((p) => (
           <a className="project-card fade-in" key={p.name} href={p.link}>
             <div className="project-media">
-              <img src={p.img} alt={p.name} />
+              <img src={ process.env.PUBLIC_URL + '/' +p.img} alt={p.name} />
               <div className="project-overlay">
                 <h3>{p.name}</h3>
                 <p>{p.desc}</p>

@@ -19,7 +19,7 @@ export default function Hero() {
 
         <div className="hero-image slide-up">
           {/* Replace with your profile image in src/assets/profile.jpg */}
-          <img src="/profile.jpg" alt="profile" />
+          <img src={process.env.PUBLIC_URL +"/profile.jpg"} alt="profile" />
         </div>
       </div>
     </section>
